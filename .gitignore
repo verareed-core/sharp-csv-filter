@@ -1,0 +1,11 @@
+# verareed-core local ignores (2733f2)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+coverage.xml
+.coverage
